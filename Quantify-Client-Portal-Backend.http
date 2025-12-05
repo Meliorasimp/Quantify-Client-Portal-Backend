@@ -1,0 +1,6 @@
+@Quantify_Client_Portal_Backend_HostAddress = http://localhost:5283
+
+GET {{Quantify_Client_Portal_Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
